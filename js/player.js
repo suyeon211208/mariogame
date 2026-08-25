@@ -122,9 +122,9 @@ export class Player {
 
   /**
    * GLTF 모델 비동기 로드 및 적용
-   * @param {string} [modelPath='/assets/models/models.glb']
+   * @param {string} [modelPath='./assets/models/models.glb']
    */
-  async loadModel(modelPath = '/assets/models/models.glb') {
+  async loadModel(modelPath = './assets/models/models.glb') {
     const gltfGroup = await loadGLTFPlayerModel(modelPath, this.width, this.height, this.depth);
     if (gltfGroup) {
       this.setModel(gltfGroup);

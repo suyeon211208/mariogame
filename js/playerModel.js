@@ -66,14 +66,14 @@ export function createProceduralPlayerMesh(width = PLAYER_CONFIG.WIDTH, height =
  * - models.glb 파일을 로드하고 충돌 크기(width/height/depth)에 맞게 자동 정렬 및 스케일링
  * - 로드 실패 또는 파일이 비어있는 경우 console.warn 후 null을 반환하여 기존 큐브로 안전하게 fallback
  * 
- * @param {string} [modelPath='/assets/models/models.glb']
+ * @param {string} [modelPath='./assets/models/models.glb']
  * @param {number} [targetWidth=PLAYER_CONFIG.WIDTH]
  * @param {number} [targetHeight=PLAYER_CONFIG.HEIGHT]
  * @param {number} [targetDepth=PLAYER_CONFIG.DEPTH]
  * @returns {Promise<THREE.Group|null>}
  */
 export async function loadGLTFPlayerModel(
-  modelPath = '/assets/models/models.glb',
+  modelPath = './assets/models/models.glb',
   targetWidth = PLAYER_CONFIG.WIDTH,
   targetHeight = PLAYER_CONFIG.HEIGHT,
   targetDepth = PLAYER_CONFIG.DEPTH

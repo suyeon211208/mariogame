@@ -1,12 +1,30 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import fs from 'fs';
 import path from 'path';
-import {defineConfig} from 'vite';
+import {defineConfig, Plugin} from 'vite';
+
+function copyStaticAssetsPlugin(): Plugin {
+  return {
+    name: 'copy-static-assets',
+    closeBundle() {
+      const copyDir = (src: string, dest: string) => {
+        if (fs.existsSync(src)) {
+          fs.mkdirSync(dest, { recursive: true });
+          fs.cpSync(src, dest, { recursive: true, force: true });
+        }
+      };
+      copyDir(path.resolve(__dirname, 'levels'), path.resolve(__dirname, 'dist/levels'));
+      copyDir(path.resolve(__dirname, 'assets'), path.resolve(__dirname, 'dist/assets'));
+      copyDir(path.resolve(__dirname, 'js'), path.resolve(__dirname, 'dist/js'));
+    },
+  };
+}
 
 export default defineConfig(() => {
   return {
     base: './',
-    plugins: [react(), tailwindcss()],
+    plugins: [react(), tailwindcss(), copyStaticAssetsPlugin()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

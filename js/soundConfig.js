@@ -80,7 +80,7 @@ export const SOUND_CONFIG = {
 
   // 배경 음악 (BGM)
   bgm: {
-    filePath: '/assets/sounds/mainbgm.mp3', // 실제 파일 경로 설정
+    filePath: './assets/sounds/mainbgm.mp3', // 실제 파일 경로 설정
     synthType: 'bgm',
     volume: 0.22,
     loop: true

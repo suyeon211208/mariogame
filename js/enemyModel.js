@@ -65,14 +65,14 @@ export function createProceduralEnemyMesh(data = {}) {
  * - 충돌 크기(width 0.9~1.0, height 0.85)에 맞게 바운딩 박스 측정 및 스케일 자동 정규화
  * - 파일이 비어있거나 로드 실패 시 console.warn 후 null 반환하여 기존 메쉬로 안전하게 fallback
  * 
- * @param {string} [modelPath='/assets/models/shark.glb']
+ * @param {string} [modelPath='./assets/models/shark.glb']
  * @param {number} [targetWidth=1.0]
  * @param {number} [targetHeight=0.85]
  * @param {number} [targetDepth=0.9]
  * @returns {Promise<THREE.Group|null>}
  */
 export async function loadEnemyModel(
-  modelPath = '/assets/models/shark.glb',
+  modelPath = './assets/models/shark.glb',
   targetWidth = 1.0,
   targetHeight = 0.85,
   targetDepth = 0.9

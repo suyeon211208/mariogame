@@ -28,7 +28,7 @@ class GameApp {
     this.container = document.getElementById('game-container') || document.body;
     this.clock = new THREE.Clock();
     
-    this.currentLevelPath = '/levels/stage1.json';
+    this.currentLevelPath = './levels/stage1.json';
     this.levelData = null;
     this.activeSeed = getActiveSeed(gameState.currentLevel);
 
@@ -236,8 +236,8 @@ class GameApp {
       // 3D 모델(플레이어 & 상어 적) 병렬 비동기 로드 (최소 로딩 지연을 위한 Promise.all 병렬 처리)
       if (!this.cachedPlayerModel || !this.cachedEnemyModelTemplate) {
         const [playerModel, enemyModelTemplate] = await Promise.all([
-          loadGLTFPlayerModel('/assets/models/models.glb'),
-          loadEnemyModel('/assets/models/shark.glb')
+          loadGLTFPlayerModel('./assets/models/models.glb'),
+          loadEnemyModel('./assets/models/shark.glb')
         ]);
         this.cachedPlayerModel = playerModel;
         this.cachedEnemyModelTemplate = enemyModelTemplate;
