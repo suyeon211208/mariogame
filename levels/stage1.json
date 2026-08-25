@@ -1,0 +1,71 @@
+{
+  "stageId": "stage_1_procedural",
+  "stageName": "World 1-1 (Procedural)",
+  "spawnPoint": {
+    "x": 0.0,
+    "y": 0.6,
+    "z": 0.0
+  },
+  "cameraBounds": {
+    "minX": -8.0,
+    "maxX": 82.0
+  },
+  "goalPoint": {
+    "id": "goal_flag",
+    "x": 84.0,
+    "y": 0.0,
+    "z": 0.0,
+    "poleHeight": 7.0,
+    "flagWidth": 1.6,
+    "flagHeight": 1.1,
+    "color": 2278750
+  },
+  "fixedStartPlatforms": [
+    {
+      "id": "plat_head_test",
+      "x": -5.0,
+      "y": 2.8,
+      "z": 0.0,
+      "width": 3.0,
+      "height": 0.8,
+      "depth": 3.0,
+      "color": 16104971,
+      "label": "Head-Bump Block"
+    },
+    {
+      "id": "plat_step_1",
+      "x": 5.0,
+      "y": 1.4,
+      "z": 0.0,
+      "width": 3.5,
+      "height": 0.8,
+      "depth": 3.0,
+      "color": 14251782,
+      "label": "Fixed Start Step"
+    }
+  ],
+  "fixedEndPlatforms": [
+    {
+      "id": "plat_pipe_giant",
+      "x": 71.0,
+      "y": 1.6,
+      "z": 0.0,
+      "width": 3.6,
+      "height": 3.2,
+      "depth": 3.6,
+      "color": 1483690,
+      "label": "Giant Warp Pipe"
+    },
+    {
+      "id": "plat_goal_base",
+      "x": 78.0,
+      "y": 1.6,
+      "z": 0.0,
+      "width": 4.0,
+      "height": 0.8,
+      "depth": 3.0,
+      "color": 14251782,
+      "label": "Goal Approach Platform"
+    }
+  ]
+}
